@@ -1,0 +1,31 @@
+name: gphy571-postfire
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  # data access
+  - pystac-client
+  - planetary-computer
+  - odc-stac
+  - earthengine-api
+  # raster, vector, and climate data
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - dask
+  - netcdf4
+  - rasterio
+  - rioxarray
+  - geopandas
+  - shapely
+  - pyproj
+  # modeling and figures
+  - scikit-learn
+  - matplotlib
+  # report
+  - python-docx
+  # notebooks
+  - jupyterlab
+  - ipykernel
